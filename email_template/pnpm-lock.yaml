@@ -1,5 +1,9 @@
 lockfileVersion: '6.0'
 
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 dependencies:
   '@maizzle/framework':
     specifier: 4.4.6
@@ -11,8 +15,8 @@ dependencies:
     specifier: ^2.0.0
     version: 2.0.0(tailwindcss@3.4.17)
   tailwindcss-email-variants:
-    specifier: ^2.0.0
-    version: 2.0.0(tailwindcss@3.4.17)
+    specifier: ^2.0.3
+    version: 2.0.3(tailwindcss@3.4.17)
   tailwindcss-mso:
     specifier: ^1.4.1
     version: 1.4.1(tailwindcss@3.4.17)
@@ -1874,7 +1878,7 @@ packages:
 
   /glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
@@ -4436,8 +4440,9 @@ packages:
       tailwindcss: 3.4.17
     dev: false
 
-  /tailwindcss-email-variants@2.0.0(tailwindcss@3.4.17):
-    resolution: {integrity: sha512-oNiHQCnh2KPfShPjqJLD2PqEgSZ9J4BUJPq3nsufJraxmMq2bowI3651GQBsxh5usT9CgmUNEkDe04d80DN9gQ==}
+  /tailwindcss-email-variants@2.0.3(tailwindcss@3.4.17):
+    resolution: {integrity: sha512-AfO4g/ZpTW7EUV9c1F3gJK6Tqud7nz54oqo0U4ik0Y9jK2Wu7KNNFFK2IuhOa2FkuwGfZp6KLs9rTzwandq/+g==}
+    engines: {node: '>=14.0.0'}
     peerDependencies:
       tailwindcss: '>=3.1.0'
     dependencies:
