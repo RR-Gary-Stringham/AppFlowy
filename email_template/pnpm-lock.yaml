@@ -1,5 +1,9 @@
 lockfileVersion: '6.0'
 
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 dependencies:
   '@maizzle/framework':
     specifier: 4.4.6
@@ -8,8 +12,8 @@ dependencies:
     specifier: ^3.3.0
     version: 3.4.17
   tailwindcss-box-shadow:
-    specifier: ^2.0.0
-    version: 2.0.0(tailwindcss@3.4.17)
+    specifier: ^2.0.3
+    version: 2.0.3(tailwindcss@3.4.17)
   tailwindcss-email-variants:
     specifier: ^2.0.0
     version: 2.0.0(tailwindcss@3.4.17)
@@ -1874,7 +1878,7 @@ packages:
 
   /glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
@@ -4428,10 +4432,10 @@ packages:
     engines: {node: '>=0.10'}
     dev: false
 
-  /tailwindcss-box-shadow@2.0.0(tailwindcss@3.4.17):
-    resolution: {integrity: sha512-RZdePEMzIpiTG0FmbncVlY6Zkqp3tBhpyCoVpc8UQBZEdGY8TqVcIrE75Si4vIz/oGDAIFRKGeKFt2HLLbLHHQ==}
+  /tailwindcss-box-shadow@2.0.3(tailwindcss@3.4.17):
+    resolution: {integrity: sha512-6K+PK7BQSP+qzH7NhLL++YvbKXY7mjgjOhc8fYu/Ajoi9hppj4s/77cvh6HjXv6wxH4vvpfR4/YnahzIyyTATQ==}
     peerDependencies:
-      tailwindcss: '>=3.0.0'
+      tailwindcss: '>=3.4.0'
     dependencies:
       tailwindcss: 3.4.17
     dev: false
