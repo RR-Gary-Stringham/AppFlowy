@@ -1,5 +1,9 @@
 lockfileVersion: '6.0'
 
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
 dependencies:
   '@maizzle/framework':
     specifier: 4.4.6
@@ -14,8 +18,8 @@ dependencies:
     specifier: ^2.0.0
     version: 2.0.0(tailwindcss@3.4.17)
   tailwindcss-mso:
-    specifier: ^1.4.1
-    version: 1.4.1(tailwindcss@3.4.17)
+    specifier: ^1.4.4
+    version: 1.4.4(tailwindcss@3.4.17)
 
 packages:
 
@@ -1874,7 +1878,7 @@ packages:
 
   /glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     dependencies:
       fs.realpath: 1.0.0
       inflight: 1.0.6
@@ -4445,10 +4449,10 @@ packages:
       tailwindcss: 3.4.17
     dev: false
 
-  /tailwindcss-mso@1.4.1(tailwindcss@3.4.17):
-    resolution: {integrity: sha512-HKxRsUtWxa3iA9KCF+vo2Mxig6ql/O8gJU6V0fM7P379uv/9wIG3Kxs+5+D22GHgsdEWlLOYevFyd5JDLb7x/g==}
+  /tailwindcss-mso@1.4.4(tailwindcss@3.4.17):
+    resolution: {integrity: sha512-bSA7vLRhkaHjFhKkKNgr1RyOn2YhaEJ2hQQOCV7MgRtQOvYkqfAYMTSoZ2Z1YgCvOD02W4Tazsz+ym6FiPFIjQ==}
     peerDependencies:
-      tailwindcss: '>=3.0.0'
+      tailwindcss: '>=3.4.0'
     dependencies:
       tailwindcss: 3.4.17
     dev: false
